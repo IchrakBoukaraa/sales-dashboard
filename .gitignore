@@ -1,0 +1,17 @@
+# ── Python ───────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+
+# ── Node / Frontend ─────────────────────
+node_modules/
+dist/
+
+# ── IDE / OS ─────────────────────────────
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
